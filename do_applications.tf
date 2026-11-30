@@ -924,7 +924,7 @@ variable "do_application_genesisdb-genesisdbce" {
 }
 
 variable "do_application_ghost-20-04" {
-  description = "Ghost 6.78.0 on Ubuntu 24.04"
+  description = "Ghost 6.79.0 on Ubuntu 24.04"
   default     = "ghost-20-04"
 }
 
@@ -949,7 +949,7 @@ variable "do_application_goauthentikio-authentik" {
 }
 
 variable "do_application_goose" {
-  description = "Goose v1.60.2 on Ubuntu 24.04"
+  description = "Goose v1.61.1 on Ubuntu 24.04"
   default     = "goose"
 }
 
