@@ -569,12 +569,12 @@ variable "do_application_codelathe-filecloud-20-04" {
 }
 
 variable "do_application_codertechnologie-vscodeserver" {
-  description = "VS Code Server 4.145.2 on Ubuntu 22.04 (LTS)"
+  description = "VS Code Server 4.146.0 on Ubuntu 22.04 (LTS)"
   default     = "codertechnologie-vscodeserver"
 }
 
 variable "do_application_codexcli" {
-  description = "Codex CLI 0.171.0 on Ubuntu 24.04"
+  description = "Codex CLI 0.172.0 on Ubuntu 24.04"
   default     = "codexcli"
 }
 
@@ -614,7 +614,7 @@ variable "do_application_cpanel-wpsquared" {
 }
 
 variable "do_application_craftcms" {
-  description = "Craft CMS 5.12.1 on 24.04"
+  description = "Craft CMS 5.12.4 on 24.04"
   default     = "craftcms"
 }
 
@@ -794,7 +794,7 @@ variable "do_application_docker-20-04" {
 }
 
 variable "do_application_dockeragent" {
-  description = "Docker Agent 1.163.0 on Ubuntu 24.04"
+  description = "Docker Agent 1.167.0 on Ubuntu 24.04"
   default     = "dockeragent"
 }
 
@@ -954,7 +954,7 @@ variable "do_application_goose" {
 }
 
 variable "do_application_gorails-hatchbox" {
-  description = "Hatchbox 1.0.13 on Ubuntu 26.04"
+  description = "Hatchbox 1.0.28 on Ubuntu 26.04"
   default     = "gorails-hatchbox"
 }
 
@@ -969,7 +969,7 @@ variable "do_application_gravitl-netmaker" {
 }
 
 variable "do_application_grokbuild" {
-  description = "Grok Build 1.0.89 on Ubuntu 24.04"
+  description = "Grok Build 1.0.92 on Ubuntu 24.04"
   default     = "grokbuild"
 }
 
@@ -1389,7 +1389,7 @@ variable "do_application_openboxes-openboxesserver" {
 }
 
 variable "do_application_openclaw" {
-  description = "OpenClaw 2026.11.10 on Ubuntu 24.04"
+  description = "OpenClaw 2026.11.12  on Ubuntu 24.04"
   default     = "openclaw"
 }
 
@@ -1399,7 +1399,7 @@ variable "do_application_opencode" {
 }
 
 variable "do_application_openhands" {
-  description = "OpenHands 1.42.0 on 24.04"
+  description = "OpenHands 1.46.0 on 24.04"
   default     = "openhands"
 }
 
@@ -1814,7 +1814,7 @@ variable "do_application_sharklabs-kibana" {
 }
 
 variable "do_application_sharklabs-logstash" {
-  description = "LogStash 9.5.7 on Ubuntu 24.04"
+  description = "LogStash on Ubuntu 24.04"
   default     = "sharklabs-logstash"
 }
 
@@ -1834,7 +1834,7 @@ variable "do_application_sharklabs-nemoclawalpha" {
 }
 
 variable "do_application_sharklabs-ollamawithopenwe" {
-  description = "Ollama with Open WebUI 0.40.16 on Ubuntu 24.04"
+  description = "Ollama with Open WebUI 0.40.19 on Ubuntu 24.04"
   default     = "sharklabs-ollamawithopenwe"
 }
 
@@ -1864,7 +1864,7 @@ variable "do_application_sharklabs-paperminecraftse" {
 }
 
 variable "do_application_sharklabs-perconamonitorin" {
-  description = "Percona Monitoring and Management 3.10.0 on Ubuntu 24.04"
+  description = "Percona Monitoring and Management 3.11.0 on Ubuntu 24.04"
   default     = "sharklabs-perconamonitorin"
 }
 
