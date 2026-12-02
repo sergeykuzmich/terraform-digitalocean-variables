@@ -33,14 +33,14 @@ variable "do_distibution_debian-13-x64" {
   default     = "debian-13-x64"
 }
 
-variable "do_distibution_fedora-43-x64" {
-  description = "Fedora 43 x64"
-  default     = "fedora-43-x64"
-}
-
 variable "do_distibution_fedora-44-x64" {
   description = "Fedora 44 x64"
   default     = "fedora-44-x64"
+}
+
+variable "do_distibution_fedora-45-x64" {
+  description = "Fedora 45 x64"
+  default     = "fedora-45-x64"
 }
 
 variable "do_distibution_gpu-amd-base" {

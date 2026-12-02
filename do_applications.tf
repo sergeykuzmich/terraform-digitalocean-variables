@@ -34,7 +34,7 @@ variable "do_application_activepieces" {
 }
 
 variable "do_application_adminbolt" {
-  description = "AdminBolt 1.9.7 on AlmaLinux 9.x"
+  description = "AdminBolt 1.9.8 on AlmaLinux 9.x"
   default     = "adminbolt"
 }
 
@@ -284,7 +284,7 @@ variable "do_application_anythingmcp" {
 }
 
 variable "do_application_apliteni-keitaro" {
-  description = "Keitaro 11.5.0 on CentOS 9 Stream"
+  description = "Keitaro 11.5.2 on CentOS 9 Stream"
   default     = "apliteni-keitaro"
 }
 
@@ -849,7 +849,7 @@ variable "do_application_elasticsearch" {
 }
 
 variable "do_application_eltrino-magento2opensour-20-04" {
-  description = "Magento 2 Open Source 1.7.0 on Ubuntu 24.04 (LTS)"
+  description = "Magento 2 Open Source 1.7.1 on Ubuntu 24.04 (LTS)"
   default     = "eltrino-magento2opensour-20-04"
 }
 
@@ -889,7 +889,7 @@ variable "do_application_flask" {
 }
 
 variable "do_application_flexifyio-flexifyiomulticl-20-04" {
-  description = "Flexify.IO Multi-cloud / Migration 2.25.1 on Ubuntu 24.04 LTS"
+  description = "Flexify.IO Multi-cloud / Migration 2.25.4 on Ubuntu 26.04 LTS"
   default     = "flexifyio-flexifyiomulticl-20-04"
 }
 
@@ -899,7 +899,7 @@ variable "do_application_flowforge" {
 }
 
 variable "do_application_flowforge-flowfuse" {
-  description = "FlowFuse 3.3.0 on Ubuntu 22.04"
+  description = "FlowFuse 3.3.1 on Ubuntu 22.04"
   default     = "flowforge-flowfuse"
 }
 
@@ -1053,6 +1053,11 @@ variable "do_application_in4it-vpnserver" {
   default     = "in4it-vpnserver"
 }
 
+variable "do_application_inboxzero-rakazo" {
+  description = "Rakazo 0.16.0 on Ubuntu 24.04 LTS"
+  default     = "inboxzero-rakazo"
+}
+
 variable "do_application_infosoftbdsoluti-nextgenswitch" {
   description = "NextGenSwitch 1.0 on AlmaLinux 9.x"
   default     = "infosoftbdsoluti-nextgenswitch"
@@ -1189,7 +1194,7 @@ variable "do_application_linuxpatchcom-linuxpatchapplia" {
 }
 
 variable "do_application_litespeedtechnol-cyberpanel-20-04" {
-  description = "CyberPanel 3.0.8-2 on Ubuntu 26.04"
+  description = "CyberPanel 3.0.21 on Ubuntu 26.04"
   default     = "litespeedtechnol-cyberpanel-20-04"
 }
 
@@ -1224,7 +1229,7 @@ variable "do_application_litespeedtechnol-openlitespeedrai-20-04" {
 }
 
 variable "do_application_litespeedtechnol-openlitespeedwor-20-04" {
-  description = "OpenLiteSpeed WordPress 7.1.4 on Ubuntu 26.04"
+  description = "OpenLiteSpeed WordPress 7.1.5 on Ubuntu 26.04"
   default     = "litespeedtechnol-openlitespeedwor-20-04"
 }
 
@@ -1524,7 +1529,7 @@ variable "do_application_paperclip" {
 }
 
 variable "do_application_passboltsa-passboltce-20-04" {
-  description = "Passbolt CE 5.18.0-2 on Debian 13"
+  description = "Passbolt CE 5.18.0-3 on Debian 13"
   default     = "passboltsa-passboltce-20-04"
 }
 
@@ -1849,7 +1854,7 @@ variable "do_application_sharklabs-opensearch" {
 }
 
 variable "do_application_sharklabs-openwebui" {
-  description = "Open WebUI 0.13.3 on Ubuntu 24.04"
+  description = "Open WebUI 0.13.5 on Ubuntu 24.04"
   default     = "sharklabs-openwebui"
 }
 
