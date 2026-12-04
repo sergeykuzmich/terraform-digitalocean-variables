@@ -589,7 +589,7 @@ variable "do_application_convoy" {
 }
 
 variable "do_application_coolify" {
-  description = "Coolify 4.7.6 on Ubuntu 24.04"
+  description = "Coolify 4.7.10 on Ubuntu 24.04"
   default     = "coolify"
 }
 
@@ -784,7 +784,7 @@ variable "do_application_discourse-20-04" {
 }
 
 variable "do_application_django-20-04" {
-  description = "Django 6.1.3 on Ubuntu 24.04"
+  description = "Django 6.1.4 on Ubuntu 24.04"
   default     = "django-20-04"
 }
 
@@ -1639,7 +1639,7 @@ variable "do_application_questdb-20-04" {
 }
 
 variable "do_application_rabbitmq" {
-  description = "RabbitMQ 4.4.1 on Ubuntu 22.04"
+  description = "RabbitMQ 4.4.1 on Ubuntu 24.04"
   default     = "rabbitmq"
 }
 
@@ -1794,7 +1794,7 @@ variable "do_application_sharklabs-dropletnfsserver" {
 }
 
 variable "do_application_sharklabs-erpodoo" {
-  description = "Odoo ERP 20.1 on Ubuntu 24.04"
+  description = "Odoo ERP 20.2 on Ubuntu 24.04"
   default     = "sharklabs-erpodoo"
 }
 
