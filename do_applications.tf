@@ -124,7 +124,7 @@ variable "do_application_amd-vllmrocm7" {
 }
 
 variable "do_application_amddeveloperclou-amdprimus" {
-  description = "AMD Primus™ v26.9.0 on Ubuntu 24.04"
+  description = "AMD Primus™ v26.10.1 on Ubuntu 24.04"
   default     = "amddeveloperclou-amdprimus"
 }
 
@@ -219,7 +219,7 @@ variable "do_application_amddeveloperclou-unslothstudio" {
 }
 
 variable "do_application_amddeveloperclou-unslothstudioroc" {
-  description = "Unsloth Studio (ROCm 7.2.4) 2026.11.10 on Ubuntu 24.04"
+  description = "Unsloth Studio (ROCm 7.2.4) 2026.12.3 on Ubuntu 24.04"
   default     = "amddeveloperclou-unslothstudioroc"
 }
 
@@ -1054,7 +1054,7 @@ variable "do_application_in4it-vpnserver" {
 }
 
 variable "do_application_inboxzero-rakazo" {
-  description = "Rakazo 0.16.0 on Ubuntu 24.04 LTS"
+  description = "Rakazo 0.20.0 on Ubuntu 24.04 LTS"
   default     = "inboxzero-rakazo"
 }
 
@@ -2104,7 +2104,7 @@ variable "do_application_whmcs" {
 }
 
 variable "do_application_wikijs-18-04" {
-  description = "Wiki.js 3.3.0 on Ubuntu 26.04 (LTS)"
+  description = "Wiki.js 3.8.0 on Ubuntu 26.04 (LTS)"
   default     = "wikijs-18-04"
 }
 
