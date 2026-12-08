@@ -954,7 +954,7 @@ variable "do_application_goose" {
 }
 
 variable "do_application_gorails-hatchbox" {
-  description = "Hatchbox 1.0.28 on Ubuntu 26.04"
+  description = "Hatchbox 1.0.29 on Ubuntu 26.04"
   default     = "gorails-hatchbox"
 }
 
