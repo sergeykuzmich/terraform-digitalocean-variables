@@ -283,6 +283,11 @@ variable "do_application_anythingmcp" {
   default     = "anythingmcp"
 }
 
+variable "do_application_apachesuperset" {
+  description = "Apache Superset 6.1.0 on Ubuntu 24.04"
+  default     = "apachesuperset"
+}
+
 variable "do_application_apliteni-keitaro" {
   description = "Keitaro 11.5.2 on CentOS 9 Stream"
   default     = "apliteni-keitaro"
@@ -569,7 +574,7 @@ variable "do_application_codelathe-filecloud-20-04" {
 }
 
 variable "do_application_codertechnologie-vscodeserver" {
-  description = "VS Code Server 4.146.0 on Ubuntu 22.04 (LTS)"
+  description = "VS Code Server 4.149.0 on Ubuntu 22.04 (LTS)"
   default     = "codertechnologie-vscodeserver"
 }
 
@@ -774,7 +779,7 @@ variable "do_application_digitaloceanai-sglang" {
 }
 
 variable "do_application_disco" {
-  description = "Disco 0.34.0 on Ubuntu 24.04"
+  description = "Disco 0.35.0 on Ubuntu 24.04"
   default     = "disco"
 }
 
@@ -809,7 +814,7 @@ variable "do_application_doteamaccount-helloworld" {
 }
 
 variable "do_application_doteamaccount-pocketbase" {
-  description = "PocketBase 0.40.6 on Ubuntu 22.04"
+  description = "PocketBase 0.43.0 on Ubuntu 24.04"
   default     = "doteamaccount-pocketbase"
 }
 
@@ -1054,7 +1059,7 @@ variable "do_application_in4it-vpnserver" {
 }
 
 variable "do_application_inboxzero-rakazo" {
-  description = "Rakazo 0.20.0 on Ubuntu 24.04 LTS"
+  description = "Rakazo 0.21.0 on Ubuntu 24.04 LTS"
   default     = "inboxzero-rakazo"
 }
 
@@ -1209,12 +1214,12 @@ variable "do_application_litespeedtechnol-openlitespeeddja-20-04" {
 }
 
 variable "do_application_litespeedtechnol-openlitespeeddru" {
-  description = "OpenLiteSpeed Drupal 11.4.7 on Ubuntu 26.04"
+  description = "OpenLiteSpeed Drupal 11.4.14 on Ubuntu 26.04"
   default     = "litespeedtechnol-openlitespeeddru"
 }
 
 variable "do_application_litespeedtechnol-openlitespeedjoo-20-04" {
-  description = "OpenLiteSpeed Joomla 6.1.3 on Ubuntu 26.04"
+  description = "OpenLiteSpeed Joomla 6.1.0 on Ubuntu 26.04"
   default     = "litespeedtechnol-openlitespeedjoo-20-04"
 }
 
@@ -1289,7 +1294,7 @@ variable "do_application_microwebercms-microweber-20-04" {
 }
 
 variable "do_application_minecraftforgeed" {
-  description = "Minecraft Forge Edition Server 26.3-66.1.9 on Ubuntu 24.04"
+  description = "Minecraft Forge Edition Server 26.3-66.1.11 on Ubuntu 24.04"
   default     = "minecraftforgeed"
 }
 
@@ -1609,7 +1614,7 @@ variable "do_application_plesk-plesktest" {
 }
 
 variable "do_application_plex" {
-  description = "Plex 1.43.5.11079-b3b13e506 on 24.04"
+  description = "Plex 1.43.6.11212-fa660d0cd on 24.04"
   default     = "plex"
 }
 
@@ -1839,7 +1844,7 @@ variable "do_application_sharklabs-nemoclawalpha" {
 }
 
 variable "do_application_sharklabs-ollamawithopenwe" {
-  description = "Ollama with Open WebUI 0.40.19 on Ubuntu 24.04"
+  description = "Ollama with Open WebUI 0.40.21 on Ubuntu 24.04"
   default     = "sharklabs-ollamawithopenwe"
 }
 
@@ -1854,7 +1859,7 @@ variable "do_application_sharklabs-opensearch" {
 }
 
 variable "do_application_sharklabs-openwebui" {
-  description = "Open WebUI 0.13.5 on Ubuntu 24.04"
+  description = "Open WebUI 0.14.0 on Ubuntu 24.04"
   default     = "sharklabs-openwebui"
 }
 
@@ -1981,6 +1986,11 @@ variable "do_application_swarmfoundation-swarmlightnode" {
 variable "do_application_swpanel" {
   description = "SWPanel 1.0 on Debian 12"
   default     = "swpanel"
+}
+
+variable "do_application_t3code" {
+  description = "T3 Code 0.1.15 on Ubuntu  24.04"
+  default     = "t3code"
 }
 
 variable "do_application_tebex-tebexrconadapter" {
