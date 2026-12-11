@@ -4,7 +4,7 @@
 
 
 variable "do_application_3cxcommunication-3cx" {
-  description = "3CX 20.0.10.1819 on Debian 12 (Bookworm)"
+  description = "3CX 20.0.10.1821 on Debian 12 (Bookworm)"
   default     = "3cxcommunication-3cx"
 }
 
@@ -1664,7 +1664,7 @@ variable "do_application_rexarsystems-ngstack" {
 }
 
 variable "do_application_ringq" {
-  description = "RingQ 9.2.0 on Debian 13 x64"
+  description = "RingQ 9.2.0.86.65120926 on 13"
   default     = "ringq"
 }
 
