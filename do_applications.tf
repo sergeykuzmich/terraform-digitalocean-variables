@@ -2144,7 +2144,7 @@ variable "do_application_ycqm" {
 }
 
 variable "do_application_yeastar-yeastarpseriesph" {
-  description = "Yeastar P-Series Phone System 83.24.0.124 on Ubuntu 24.04 LTS"
+  description = "Yeastar P-Series Phone System 83.25.0.29 on Ubuntu 24.04 LTS"
   default     = "yeastar-yeastarpseriesph"
 }
 
