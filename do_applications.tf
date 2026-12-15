@@ -24,7 +24,7 @@ variable "do_application_aapanel-aapanellnmp" {
 }
 
 variable "do_application_abilityai-trinity" {
-  description = "Trinity 1.0.5 on Ubuntu 24.04"
+  description = "Trinity 1.1.0 on Ubuntu 24.04"
   default     = "abilityai-trinity"
 }
 
@@ -39,7 +39,7 @@ variable "do_application_adminbolt" {
 }
 
 variable "do_application_airflow" {
-  description = "Airflow 3.4.0 on Ubuntu 24.04"
+  description = "Airflow 3.4.1 on Ubuntu 24.04"
   default     = "airflow"
 }
 
@@ -264,7 +264,7 @@ variable "do_application_amddevelopercloud-vllm0271vllmomni0270rc1rocm714" {
 }
 
 variable "do_application_analythium-shinyproxy-20-04" {
-  description = "ShinyProxy 3.2.4 on Ubuntu 24.04"
+  description = "ShinyProxy 3.2.5 on Ubuntu 24.04"
   default     = "analythium-shinyproxy-20-04"
 }
 
@@ -449,7 +449,7 @@ variable "do_application_bigcloud-odoo" {
 }
 
 variable "do_application_bitwarden" {
-  description = "Bitwarden 2026.11.0 on Ubuntu 24.04"
+  description = "Bitwarden 2026.11.3 on Ubuntu 24.04"
   default     = "bitwarden"
 }
 
@@ -489,7 +489,7 @@ variable "do_application_bunkercloudservi-warpspeedvpn-18-04" {
 }
 
 variable "do_application_buzz" {
-  description = "Buzz 0.3.0 on 24.04"
+  description = "Buzz 0.3.0 on Ubuntu 24.04"
   default     = "buzz"
 }
 
@@ -594,7 +594,7 @@ variable "do_application_convoy" {
 }
 
 variable "do_application_coolify" {
-  description = "Coolify 4.7.10 on Ubuntu 24.04"
+  description = "Coolify 4.7.11 on Ubuntu 24.04"
   default     = "coolify"
 }
 
@@ -619,7 +619,7 @@ variable "do_application_cpanel-wpsquared" {
 }
 
 variable "do_application_craftcms" {
-  description = "Craft CMS 5.12.4 on 24.04"
+  description = "Craft CMS 5.12.6 on 24.04"
   default     = "craftcms"
 }
 
@@ -794,12 +794,12 @@ variable "do_application_django-20-04" {
 }
 
 variable "do_application_docker-20-04" {
-  description = "Docker on Ubuntu 22.04"
+  description = "Docker on Ubuntu 24.04"
   default     = "docker-20-04"
 }
 
 variable "do_application_dockeragent" {
-  description = "Docker Agent 1.167.0 on Ubuntu 24.04"
+  description = "Docker Agent 1.171.0 on Ubuntu 24.04"
   default     = "dockeragent"
 }
 
@@ -959,7 +959,7 @@ variable "do_application_goose" {
 }
 
 variable "do_application_gorails-hatchbox" {
-  description = "Hatchbox 1.0.29 on Ubuntu 26.04"
+  description = "Hatchbox 1.0.30 on Ubuntu 26.04"
   default     = "gorails-hatchbox"
 }
 
@@ -1059,7 +1059,7 @@ variable "do_application_in4it-vpnserver" {
 }
 
 variable "do_application_inboxzero-rakazo" {
-  description = "Rakazo 0.21.0 on Ubuntu 24.04 LTS"
+  description = "Rakazo 0.30.0 on Ubuntu 24.04 LTS"
   default     = "inboxzero-rakazo"
 }
 
@@ -1534,7 +1534,7 @@ variable "do_application_paperclip" {
 }
 
 variable "do_application_passboltsa-passboltce-20-04" {
-  description = "Passbolt CE 5.18.0-3 on Debian 13"
+  description = "Passbolt CE 5.19.0-1 on Debian 13"
   default     = "passboltsa-passboltce-20-04"
 }
 
@@ -1784,7 +1784,7 @@ variable "do_application_sharklabs-codeserver1" {
 }
 
 variable "do_application_sharklabs-conduktorconsole" {
-  description = "Conduktor Console 1.49.0 on Ubuntu 24.04"
+  description = "Conduktor Console 1.49.1 on Ubuntu 24.04"
   default     = "sharklabs-conduktorconsole"
 }
 
@@ -1993,6 +1993,11 @@ variable "do_application_t3code" {
   default     = "t3code"
 }
 
+variable "do_application_tanstackstart" {
+  description = "TanStack Start 1.170.1 on Ubuntu 24.04"
+  default     = "tanstackstart"
+}
+
 variable "do_application_tebex-tebexrconadapter" {
   description = "Tebex RCON Adapter 1.1.1 on 24.04"
   default     = "tebex-tebexrconadapter"
@@ -2174,7 +2179,7 @@ variable "do_application_zabbix-zabbixserver64" {
 }
 
 variable "do_application_zeroclaw" {
-  description = "ZeroClaw 0.9.0 on Ubuntu 24.04"
+  description = "ZeroClaw v0.9.1 on Ubuntu 24.04"
   default     = "zeroclaw"
 }
 
