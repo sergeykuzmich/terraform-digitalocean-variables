@@ -579,7 +579,7 @@ variable "do_application_codertechnologie-vscodeserver" {
 }
 
 variable "do_application_codexcli" {
-  description = "Codex CLI 0.172.0 on Ubuntu 24.04"
+  description = "Codex CLI 0.174.0 on Ubuntu 24.04"
   default     = "codexcli"
 }
 
@@ -954,7 +954,7 @@ variable "do_application_goauthentikio-authentik" {
 }
 
 variable "do_application_goose" {
-  description = "Goose v1.61.1 on Ubuntu 24.04"
+  description = "Goose v1.62.0 on Ubuntu 24.04"
   default     = "goose"
 }
 
@@ -974,7 +974,7 @@ variable "do_application_gravitl-netmaker" {
 }
 
 variable "do_application_grokbuild" {
-  description = "Grok Build 1.0.92 on Ubuntu 24.04"
+  description = "Grok Build 1.0.106 on Ubuntu 24.04"
   default     = "grokbuild"
 }
 
@@ -1119,7 +1119,7 @@ variable "do_application_josecanchila-thormail" {
 }
 
 variable "do_application_kandralabs-zulip-18-04" {
-  description = "Zulip 13.3 on Ubuntu 22.04"
+  description = "Zulip 13.4 on Ubuntu 22.04"
   default     = "kandralabs-zulip-18-04"
 }
 
@@ -1314,7 +1314,7 @@ variable "do_application_monetdbsolutions-monetdb" {
 }
 
 variable "do_application_mongodb-18-04" {
-  description = "MongoDB 8.0.38 on Ubuntu 24.04"
+  description = "MongoDB 8.0.40 on Ubuntu 24.04"
   default     = "mongodb-18-04"
 }
 
@@ -1409,7 +1409,7 @@ variable "do_application_opencode" {
 }
 
 variable "do_application_openhands" {
-  description = "OpenHands 1.46.0 on 24.04"
+  description = "OpenHands 1.50.0 on 24.04"
   default     = "openhands"
 }
 
@@ -2019,7 +2019,7 @@ variable "do_application_techdomeai-sparrowcommunityedition1" {
 }
 
 variable "do_application_temporal" {
-  description = "Temporal 1.32.2 on Ubuntu 24.04"
+  description = "Temporal 1.32.3 on Ubuntu 24.04"
   default     = "temporal"
 }
 
@@ -2041,6 +2041,11 @@ variable "do_application_ubuntudesktopgno" {
 variable "do_application_uibakery" {
   description = "UI Bakery 3.96.2 on Ubuntu 24.04"
   default     = "uibakery"
+}
+
+variable "do_application_unicornlabs-unicornpanel" {
+  description = "Unicorn Panel 1.0 on Ubuntu 24.04"
+  default     = "unicornlabs-unicornpanel"
 }
 
 variable "do_application_utnadmins-utunnelvpn" {
