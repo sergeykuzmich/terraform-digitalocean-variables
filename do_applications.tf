@@ -829,7 +829,7 @@ variable "do_application_dreamfactory" {
 }
 
 variable "do_application_easypanel" {
-  description = "Easypanel 1.16.0 on Ubuntu 22.04"
+  description = "Easypanel 2.41.2 on Ubuntu 24.04"
   default     = "easypanel"
 }
 
@@ -1044,7 +1044,7 @@ variable "do_application_ibsurgeon-hqbirdfirebirdv5" {
 }
 
 variable "do_application_icewarp" {
-  description = "IceWarp 14.3.0.14 on Rocky Linux 9.x"
+  description = "IceWarp 14.3.0.16 on Rocky Linux 9.x"
   default     = "icewarp"
 }
 
@@ -1209,7 +1209,7 @@ variable "do_application_litespeedtechnol-openlitespeedcla-18-04" {
 }
 
 variable "do_application_litespeedtechnol-openlitespeeddja-20-04" {
-  description = "OpenLiteSpeed Django 6.1.3 on Ubuntu 26.04"
+  description = "OpenLiteSpeed Django 6.1.4 on Ubuntu 26.04"
   default     = "litespeedtechnol-openlitespeeddja-20-04"
 }
 
@@ -1234,7 +1234,7 @@ variable "do_application_litespeedtechnol-openlitespeedrai-20-04" {
 }
 
 variable "do_application_litespeedtechnol-openlitespeedwor-20-04" {
-  description = "OpenLiteSpeed WordPress 7.1.5 on Ubuntu 26.04"
+  description = "OpenLiteSpeed WordPress 7.2.0 on Ubuntu 26.04"
   default     = "litespeedtechnol-openlitespeedwor-20-04"
 }
 
@@ -1294,7 +1294,7 @@ variable "do_application_microwebercms-microweber-20-04" {
 }
 
 variable "do_application_minecraftforgeed" {
-  description = "Minecraft Forge Edition Server 26.3-66.1.11 on Ubuntu 24.04"
+  description = "Minecraft Forge Edition Server 26.4-67.0.6 on Ubuntu 24.04"
   default     = "minecraftforgeed"
 }
 
@@ -1364,7 +1364,7 @@ variable "do_application_nirvatosoftware-nirvashare-20-04" {
 }
 
 variable "do_application_nod" {
-  description = "Nod 0.7.2 on Ubuntu 24.04"
+  description = "Nod 0.10.16 on Ubuntu 24.04"
   default     = "nod"
 }
 
@@ -1399,7 +1399,7 @@ variable "do_application_openboxes-openboxesserver" {
 }
 
 variable "do_application_openclaw" {
-  description = "OpenClaw 2026.11.12  on Ubuntu 24.04"
+  description = "OpenClaw 2026.12.13 on Ubuntu 24.04"
   default     = "openclaw"
 }
 
@@ -1814,7 +1814,7 @@ variable "do_application_sharklabs-jupyternotebook" {
 }
 
 variable "do_application_sharklabs-keycloak" {
-  description = "Keycloak 26.8.2 on Ubuntu 24.04"
+  description = "Keycloak 26.8.3 on Ubuntu 24.04"
   default     = "sharklabs-keycloak"
 }
 
