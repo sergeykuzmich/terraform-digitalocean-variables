@@ -904,7 +904,7 @@ variable "do_application_flowforge" {
 }
 
 variable "do_application_flowforge-flowfuse" {
-  description = "FlowFuse 3.3.1 on Ubuntu 22.04"
+  description = "FlowFuse 3.4.0 on Ubuntu 22.04"
   default     = "flowforge-flowfuse"
 }
 
@@ -929,7 +929,7 @@ variable "do_application_genesisdb-genesisdbce" {
 }
 
 variable "do_application_ghost-20-04" {
-  description = "Ghost 6.79.0 on Ubuntu 24.04"
+  description = "Ghost 6.81.2 on Ubuntu 24.04"
   default     = "ghost-20-04"
 }
 
@@ -939,7 +939,7 @@ variable "do_application_gibsonai-memori" {
 }
 
 variable "do_application_githubactionsrun" {
-  description = "Github Actions Runner 2.338.2 on 24.04"
+  description = "Github Actions Runner 2.339.0 on 24.04"
   default     = "githubactionsrun"
 }
 
@@ -1099,7 +1099,7 @@ variable "do_application_jelastic-virtuozzoapplica" {
 }
 
 variable "do_application_jellyfin" {
-  description = "Jellyfin 12.4 on 24.04"
+  description = "Jellyfin 12.4 on Ubuntu 24.04"
   default     = "jellyfin"
 }
 
@@ -1159,7 +1159,7 @@ variable "do_application_laravel-forge-ubuntu-22-04" {
 }
 
 variable "do_application_laravel-forge-ubuntu-24-04" {
-  description = "Laravel Forge - Ubuntu 24.04 0.5.4 on Ubuntu 24.04"
+  description = "Laravel Forge - Ubuntu 24.04 0.5.5 on Ubuntu 24.04"
   default     = "laravel-forge-ubuntu-24-04"
 }
 
@@ -1174,7 +1174,7 @@ variable "do_application_laravelforge-laravelforgeubun" {
 }
 
 variable "do_application_laravelforge-laravelforgeubuntu2604" {
-  description = "Laravel Forge - Ubuntu 26.04 0.1.3 on Ubuntu 26.04"
+  description = "Laravel Forge - Ubuntu 26.04 0.1.4 on Ubuntu 26.04"
   default     = "laravelforge-laravelforgeubuntu2604"
 }
 
@@ -1214,7 +1214,7 @@ variable "do_application_litespeedtechnol-openlitespeeddja-20-04" {
 }
 
 variable "do_application_litespeedtechnol-openlitespeeddru" {
-  description = "OpenLiteSpeed Drupal 11.4.14 on Ubuntu 26.04"
+  description = "OpenLiteSpeed Drupal 11.5.1 on Ubuntu 26.04"
   default     = "litespeedtechnol-openlitespeeddru"
 }
 
@@ -1229,7 +1229,7 @@ variable "do_application_litespeedtechnol-openlitespeednod-20-04" {
 }
 
 variable "do_application_litespeedtechnol-openlitespeedrai-20-04" {
-  description = "OpenLiteSpeed Rails 8.1.4 on Ubuntu 26.04"
+  description = "OpenLiteSpeed Rails 8.1.4.1 on Ubuntu 26.04"
   default     = "litespeedtechnol-openlitespeedrai-20-04"
 }
 
@@ -1834,7 +1834,7 @@ variable "do_application_sharklabs-matrixsynapsebac-10" {
 }
 
 variable "do_application_sharklabs-minecraftjavaedi-18-04" {
-  description = "Minecraft: Java Edition Server 26.3 on Ubuntu 24.04"
+  description = "Minecraft: Java Edition Server 26.4 on Ubuntu 24.04"
   default     = "sharklabs-minecraftjavaedi-18-04"
 }
 
@@ -1879,7 +1879,7 @@ variable "do_application_sharklabs-perconamonitorin" {
 }
 
 variable "do_application_sharklabs-piholevpn" {
-  description = "Pi-hole VPN 0.2.1-beta on Debian 11"
+  description = "Pi-hole VPN 6.6 on Debian 13"
   default     = "sharklabs-piholevpn"
 }
 
