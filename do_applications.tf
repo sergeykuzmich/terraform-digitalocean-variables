@@ -49,7 +49,7 @@ variable "do_application_akaunting-20-04" {
 }
 
 variable "do_application_alby-albyhub" {
-  description = "Alby Hub v1.24.8 on Ubuntu 24.04"
+  description = "Alby Hub v1.24.9 on Ubuntu 24.04"
   default     = "alby-albyhub"
 }
 
@@ -574,7 +574,7 @@ variable "do_application_codelathe-filecloud-20-04" {
 }
 
 variable "do_application_codertechnologie-vscodeserver" {
-  description = "VS Code Server 4.149.0 on Ubuntu 22.04 (LTS)"
+  description = "VS Code Server 4.150.0 on Ubuntu 22.04 (LTS)"
   default     = "codertechnologie-vscodeserver"
 }
 
@@ -594,7 +594,7 @@ variable "do_application_convoy" {
 }
 
 variable "do_application_coolify" {
-  description = "Coolify 4.7.11 on Ubuntu 24.04"
+  description = "Coolify 4.7.12 on Ubuntu 24.04"
   default     = "coolify"
 }
 
@@ -814,7 +814,7 @@ variable "do_application_doteamaccount-helloworld" {
 }
 
 variable "do_application_doteamaccount-pocketbase" {
-  description = "PocketBase 0.43.0 on Ubuntu 24.04"
+  description = "PocketBase 0.40.6 on Ubuntu 24.04"
   default     = "doteamaccount-pocketbase"
 }
 
@@ -856,6 +856,11 @@ variable "do_application_elasticsearch" {
 variable "do_application_eltrino-magento2opensour-20-04" {
   description = "Magento 2 Open Source 1.7.1 on Ubuntu 24.04 (LTS)"
   default     = "eltrino-magento2opensour-20-04"
+}
+
+variable "do_application_ethora-ethoracore" {
+  description = "Ethora Core 26.11 on Ubuntu 24.04"
+  default     = "ethora-ethoracore"
 }
 
 variable "do_application_eummena-moodle-10" {
@@ -939,7 +944,7 @@ variable "do_application_gibsonai-memori" {
 }
 
 variable "do_application_githubactionsrun" {
-  description = "Github Actions Runner 2.339.0 on 24.04"
+  description = "Github Actions Runner 2.339.0 on Ubuntu 24.04"
   default     = "githubactionsrun"
 }
 
@@ -1009,7 +1014,7 @@ variable "do_application_herdr" {
 }
 
 variable "do_application_hermesagent" {
-  description = "Hermes Agent v2026.9.24 on Ubuntu 24.04"
+  description = "Hermes Agent v1.0.7 on Ubuntu 24.04"
   default     = "hermesagent"
 }
 
@@ -1224,7 +1229,7 @@ variable "do_application_litespeedtechnol-openlitespeedjoo-20-04" {
 }
 
 variable "do_application_litespeedtechnol-openlitespeednod-20-04" {
-  description = "OpenLiteSpeed NodeJS 26.12.1 on Ubuntu 26.04"
+  description = "OpenLiteSpeed NodeJS 26.15.0 on Ubuntu 26.04"
   default     = "litespeedtechnol-openlitespeednod-20-04"
 }
 
@@ -1399,7 +1404,7 @@ variable "do_application_openboxes-openboxesserver" {
 }
 
 variable "do_application_openclaw" {
-  description = "OpenClaw 2026.12.13 on Ubuntu 24.04"
+  description = "OpenClaw 2026.12.14 on Ubuntu 24.04"
   default     = "openclaw"
 }
 
@@ -1629,7 +1634,7 @@ variable "do_application_privatebydefault" {
 }
 
 variable "do_application_prometheus-18-04" {
-  description = "Prometheus 3.16.0 on Ubuntu 24.04"
+  description = "Prometheus 3.17.0 on Ubuntu 24.04"
   default     = "prometheus-18-04"
 }
 
@@ -1874,7 +1879,7 @@ variable "do_application_sharklabs-paperminecraftse" {
 }
 
 variable "do_application_sharklabs-perconamonitorin" {
-  description = "Percona Monitoring and Management 3.11.0 on Ubuntu 24.04"
+  description = "Percona Monitoring and Management 3.12.0 on Ubuntu 24.04"
   default     = "sharklabs-perconamonitorin"
 }
 
