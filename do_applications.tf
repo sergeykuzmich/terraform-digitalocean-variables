@@ -1064,7 +1064,7 @@ variable "do_application_in4it-vpnserver" {
 }
 
 variable "do_application_inboxzero-rakazo" {
-  description = "Rakazo 0.30.0 on Ubuntu 24.04 LTS"
+  description = "Rakazo 0.37.0 on Ubuntu 24.04 LTS"
   default     = "inboxzero-rakazo"
 }
 
@@ -1864,7 +1864,7 @@ variable "do_application_sharklabs-opensearch" {
 }
 
 variable "do_application_sharklabs-openwebui" {
-  description = "Open WebUI 0.14.0 on Ubuntu 24.04"
+  description = "Open WebUI 0.14.3 on Ubuntu 24.04"
   default     = "sharklabs-openwebui"
 }
 
