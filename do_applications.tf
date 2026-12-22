@@ -279,7 +279,7 @@ variable "do_application_antmedia-antmediaserveren-18-04" {
 }
 
 variable "do_application_anythingmcp" {
-  description = "AnythingMCP 0.18.0 on Ubuntu 24.04"
+  description = "AnythingMCP 0.55.38 on Ubuntu 24.04"
   default     = "anythingmcp"
 }
 
@@ -1014,7 +1014,7 @@ variable "do_application_herdr" {
 }
 
 variable "do_application_hermesagent" {
-  description = "Hermes Agent v1.0.7 on Ubuntu 24.04"
+  description = "Hermes Agent v1.0.8 on Ubuntu 24.04"
   default     = "hermesagent"
 }
 
@@ -1064,7 +1064,7 @@ variable "do_application_in4it-vpnserver" {
 }
 
 variable "do_application_inboxzero-rakazo" {
-  description = "Rakazo 0.37.0 on Ubuntu 24.04 LTS"
+  description = "Rakazo 0.39.0 on Ubuntu 24.04 LTS"
   default     = "inboxzero-rakazo"
 }
 
@@ -1124,7 +1124,7 @@ variable "do_application_josecanchila-thormail" {
 }
 
 variable "do_application_kandralabs-zulip-18-04" {
-  description = "Zulip 13.4 on Ubuntu 22.04"
+  description = "Zulip 13.5 on Ubuntu 22.04"
   default     = "kandralabs-zulip-18-04"
 }
 
@@ -1389,7 +1389,7 @@ variable "do_application_omniedge-omniedgesupernod" {
 }
 
 variable "do_application_omniroute" {
-  description = "OmniRoute 3.8.53 on 24.04"
+  description = "OmniRoute 3.8.55 on 24.04"
   default     = "omniroute"
 }
 
@@ -1754,7 +1754,7 @@ variable "do_application_securityroots-dradis" {
 }
 
 variable "do_application_sekoyatech-libredbstudio" {
-  description = "LibreDB Studio 1.0.0 on 24.04"
+  description = "LibreDB Studio 2.5.0 on 24.04"
   default     = "sekoyatech-libredbstudio"
 }
 
@@ -2129,7 +2129,7 @@ variable "do_application_whmcs" {
 }
 
 variable "do_application_wikijs-18-04" {
-  description = "Wiki.js 3.8.0 on Ubuntu 26.04 (LTS)"
+  description = "Wiki.js 3.11.0 on Ubuntu 26.04 (LTS)"
   default     = "wikijs-18-04"
 }
 
