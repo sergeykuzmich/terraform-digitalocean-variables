@@ -1004,7 +1004,7 @@ variable "do_application_harperdb-18-04" {
 }
 
 variable "do_application_hashicorpvault" {
-  description = "HashiCorp Vault 2.2.2 on Ubuntu 24.04"
+  description = "HashiCorp Vault 2.2.3 on Ubuntu 24.04"
   default     = "hashicorpvault"
 }
 
@@ -1669,7 +1669,7 @@ variable "do_application_rexarsystems-ngstack" {
 }
 
 variable "do_application_ringq" {
-  description = "RingQ 9.2.0.86.65120926 on 13"
+  description = "RingQ 9.2.0.88.65121826 on 13"
   default     = "ringq"
 }
 
@@ -1749,7 +1749,7 @@ variable "do_application_seatablegmbh-seatable" {
 }
 
 variable "do_application_securityroots-dradis" {
-  description = "dradis 5.5.0 on Debian 13"
+  description = "dradis 5.5.1 on Debian 13.8"
   default     = "securityroots-dradis"
 }
 
